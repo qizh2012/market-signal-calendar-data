@@ -6107,7 +6107,7 @@
       "交割日"
     ],
     "createdAt": "2026-09-29T16:47:50.040Z",
-    "updatedAt": "2026-11-29T19:00:04.803Z",
+    "updatedAt": "2026-12-04T18:45:54.563Z",
     "id": "cn-index-futures-expiry-2026-12",
     "seriesKey": "cn-index-futures-expiry",
     "title": "12月A股股指期货交割日",
@@ -6140,7 +6140,7 @@
       "贷款市场报价利率"
     ],
     "createdAt": "2026-09-29T16:47:50.040Z",
-    "updatedAt": "2026-11-29T19:00:04.803Z",
+    "updatedAt": "2026-12-04T18:45:54.563Z",
     "id": "cn-lpr-2026-12",
     "seriesKey": "cn-lpr",
     "title": "12月LPR报价",
@@ -6462,7 +6462,7 @@
       "非制造业PMI"
     ],
     "createdAt": "2026-10-29T17:18:47.781Z",
-    "updatedAt": "2026-11-29T19:00:04.803Z",
+    "updatedAt": "2026-12-04T18:45:54.563Z",
     "id": "cn-official-pmi-2026-12",
     "seriesKey": "cn-official-pmi",
     "title": "中国12月官方PMI",
@@ -6497,7 +6497,7 @@
       "失业率"
     ],
     "createdAt": "2026-10-29T17:18:47.781Z",
-    "updatedAt": "2026-11-29T19:00:04.803Z",
+    "updatedAt": "2026-12-04T18:45:54.563Z",
     "id": "us-nfp-2026-12",
     "seriesKey": "us-nfp",
     "title": "美国12月非农就业与失业率",
