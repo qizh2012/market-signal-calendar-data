@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T23:02:03.854Z",
-  "mode": "month-end",
+  "generatedAt": "2027-01-01T17:57:02.691Z",
+  "mode": "weekly",
   "eventCount": 207,
-  "added": 9,
-  "updated": 21,
-  "windowStart": "2026-12-31",
-  "windowEnd": "2027-03-31",
+  "added": 0,
+  "updated": 3,
+  "windowStart": "2027-01-02",
+  "windowEnd": "2027-02-02",
   "verifiedBackfillCount": 46,
   "verifiedBackfillFiles": [
     "verified-backfill-2026-ytd-core.json",

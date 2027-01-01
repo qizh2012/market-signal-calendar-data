@@ -6712,7 +6712,7 @@
       "交割日"
     ],
     "createdAt": "2026-10-29T17:18:47.781Z",
-    "updatedAt": "2026-12-30T23:02:03.854Z",
+    "updatedAt": "2027-01-01T17:57:02.691Z",
     "id": "cn-index-futures-expiry-2027-01",
     "seriesKey": "cn-index-futures-expiry",
     "title": "1月A股股指期货交割日",
@@ -6745,7 +6745,7 @@
       "贷款市场报价利率"
     ],
     "createdAt": "2026-10-29T17:18:47.781Z",
-    "updatedAt": "2026-12-30T23:02:03.854Z",
+    "updatedAt": "2027-01-01T17:57:02.691Z",
     "id": "cn-lpr-2027-01",
     "seriesKey": "cn-lpr",
     "title": "1月LPR报价",
@@ -6815,7 +6815,7 @@
       "非制造业PMI"
     ],
     "createdAt": "2026-11-29T19:00:04.803Z",
-    "updatedAt": "2026-12-30T23:02:03.854Z",
+    "updatedAt": "2027-01-01T17:57:02.691Z",
     "id": "cn-official-pmi-2027-01",
     "seriesKey": "cn-official-pmi",
     "title": "中国1月官方PMI",
